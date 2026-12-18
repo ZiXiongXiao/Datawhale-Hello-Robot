@@ -1,0 +1,83 @@
+[LiDAR] chapter8_lidar_left: first valid scan, 104784 points at render frame 2
+[LiDAR] chapter8_lidar_right: first valid scan, 104175 points at render frame 2
+[scan] frame=1 index=0 points=47837
+[scan] frame=25 index=1 points=61846
+[scan] frame=49 index=2 points=59719
+[scan] frame=73 index=3 points=55260
+[scan] frame=97 index=4 points=58650
+[scan] frame=127 index=5 points=55288
+[scan] frame=157 index=6 points=55504
+[scan] frame=181 index=7 points=53008
+[scan] frame=205 index=8 points=56951
+[scan] frame=229 index=9 points=55321
+[scan] frame=253 index=10 points=54936
+[scan] frame=277 index=11 points=53938
+[scan] frame=301 index=12 points=53125
+[scan] frame=313 index=13 points=52898
+[scan] frame=325 index=14 points=52661
+[scan] frame=337 index=15 points=52700
+[scan] frame=349 index=16 points=53058
+[scan] frame=361 index=17 points=53947
+[scan] frame=373 index=18 points=54544
+[scan] frame=403 index=19 points=50672
+[scan] frame=433 index=20 points=53613
+[scan] frame=464 index=21 points=53989
+[scan] frame=493 index=22 points=48659
+[scan] frame=523 index=23 points=52148
+[scan] frame=552 index=24 points=53523
+[scan] frame=588 index=25 points=53224
+[scan] frame=618 index=26 points=53291
+[scan] frame=648 index=27 points=27227
+[scan] frame=690 index=28 points=45787
+[scan] frame=702 index=29 points=51808
+[scan] frame=714 index=30 points=58113
+[scan] frame=727 index=31 points=45844
+[scan] frame=738 index=32 points=51750
+[scan] frame=751 index=33 points=53677
+[scan] frame=775 index=34 points=47219
+[scan] frame=799 index=35 points=44925
+[scan] frame=822 index=36 points=53063
+[scan] frame=847 index=37 points=47082
+[scan] frame=882 index=38 points=51318
+[scan] frame=907 index=39 points=48391
+[scan] frame=936 index=40 points=57190
+[scan] frame=960 index=41 points=48934
+[scan] frame=984 index=42 points=63133
+[scan] frame=1008 index=43 points=59421
+[scan] frame=1038 index=44 points=43864
+[scan] frame=1062 index=45 points=57319
+[scan] frame=1079 index=46 points=50072
+[scan] frame=1092 index=47 points=52874
+[scan] frame=1110 index=48 points=48386
+[scan] frame=1122 index=49 points=60375
+[scan] frame=1157 index=50 points=51787
+[scan] frame=1188 index=51 points=45410
+[loop] LoopResult(source=1, target=51, relative_pose=Pose2D(x=-0.20012991895215354, y=1.943387857764579, yaw=-1.5686030391433303), rmse=0.17161001554205613, inlier_ratio=0.8928571428571429, descriptor_score=0.3162055652144321)
+[scan] frame=1217 index=52 points=49203
+[loop] LoopResult(source=3, target=52, relative_pose=Pose2D(x=-0.6545863944000742, y=1.719721592744062, yaw=-1.5659873765525187), rmse=0.1683842521426063, inlier_ratio=0.6785714285714286, descriptor_score=0.31651317497216225)
+[scan] frame=1248 index=53 points=50280
+[loop] LoopResult(source=3, target=53, relative_pose=Pose2D(x=-0.6933141608727553, y=1.4591318805254556, yaw=-1.5698041273466157), rmse=0.15050315230151387, inlier_ratio=0.6952380952380952, descriptor_score=0.30858101635227514)
+[scan] frame=1277 index=54 points=54801
+[loop] LoopResult(source=3, target=54, relative_pose=Pose2D(x=-0.6713307592563165, y=1.2327068948071151, yaw=-1.568041017849388), rmse=0.14791824724066832, inlier_ratio=0.6404761904761904, descriptor_score=0.29832871575108294)
+[scan] frame=1307 index=55 points=59298
+[loop] LoopResult(source=3, target=55, relative_pose=Pose2D(x=-0.6796781039808594, y=0.9747183233700523, yaw=-1.5701311779136993), rmse=0.15571103174428083, inlier_ratio=0.7119047619047619, descriptor_score=0.3300822252102037)
+[scan] frame=1337 index=56 points=59582
+[loop] LoopResult(source=3, target=56, relative_pose=Pose2D(x=-0.6798910719574242, y=0.7316281033359332, yaw=-1.5701097153339456), rmse=0.15296197166966155, inlier_ratio=0.7357142857142858, descriptor_score=0.326004817632045)
+[scan] frame=1367 index=57 points=59766
+[loop] LoopResult(source=3, target=57, relative_pose=Pose2D(x=-0.6828205004864508, y=0.5137496876892194, yaw=-1.5697710868267747), rmse=0.14621554073469575, inlier_ratio=0.7047619047619048, descriptor_score=0.3174268929536642)
+[scan] frame=1398 index=58 points=59747
+[loop] LoopResult(source=3, target=58, relative_pose=Pose2D(x=-0.6829209281135566, y=0.25508507481645537, yaw=-1.570861727101162), rmse=0.1528533639623088, inlier_ratio=0.6976190476190476, descriptor_score=0.30757053935017037)
+[scan] frame=1439 index=59 points=61087
+[scan] frame=1451 index=60 points=61690
+[scan] frame=1463 index=61 points=62423
+[scan] frame=1475 index=62 points=62537
+[scan] frame=1487 index=63 points=62210
+[scan] frame=1499 index=64 points=57747
+[scan] frame=1523 index=65 points=61101
+[loop] LoopResult(source=1, target=65, relative_pose=Pose2D(x=-0.013080883474260084, y=0.0013530560078115384, yaw=0.001232848790811758), rmse=0.17050826848745126, inlier_ratio=0.9023809523809524, descriptor_score=0.011265913234947234)
+[scan] frame=1546 index=66 points=57543
+[loop] LoopResult(source=2, target=66, relative_pose=Pose2D(x=-0.01635026626963519, y=-0.005115126000815631, yaw=0.0012080423647011784), rmse=0.15520253913505266, inlier_ratio=0.8952380952380953, descriptor_score=0.010434259769827536)
+[保存] 3D 地图：outputs/task2/offline/warehouse.ply，800000 点
+[保存] 2D 地图：outputs/task2/offline/warehouse.pgm / outputs/task2/offline/warehouse.yaml / outputs/task2/offline/warehouse.png
+[保存] 漂移/优化轨迹：outputs/task2/offline/warehouse_trajectory.csv
+[完成] keyframes=67, loop_closures=10
