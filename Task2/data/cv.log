@@ -1,0 +1,5 @@
+[G2VisionSimulation] Isaac Sim 应用已启动
+[G2VisionSimulation] 场景：/root/hello-robot/assets/isaac/5.0/Isaac/Environments/Simple_Warehouse/full_warehouse.usd
+[G2VisionSimulation] G2：46 个自由度
+[G2RGBCamera] 已初始化 head_front：/genie/head_link3/head_front_Camera, resolution=(640, 400)
+[OpenCV] 已保存：/root/hello-robot/outputs/chapter7/opencv_basics.jpg

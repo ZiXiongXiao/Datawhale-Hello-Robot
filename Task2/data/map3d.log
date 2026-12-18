@@ -1,0 +1,24 @@
+[G2MappingSimulation] 已加载 Simple Warehouse 与 G2，频率 60 Hz
+[LiDAR mount OK] chapter8_lidar_left: /genie/base_link/chapter8_lidar_left/sensor
+[LiDAR mount OK] chapter8_lidar_right: /genie/base_link/chapter8_lidar_right/sensor
+[LiDAR] chapter8_lidar_left: first valid scan, 104765 points at render frame 2
+[LiDAR] chapter8_lidar_right: first valid scan, 104153 points at render frame 2
+[建图] frame=0218, keyframes=10, loops=0, map_size=168108, scan_points=51434
+[建图] frame=0440, keyframes=20, loops=0, map_size=316560, scan_points=48682
+[建图] frame=0708, keyframes=30, loops=0, map_size=418295, scan_points=48586
+[建图] frame=0931, keyframes=40, loops=0, map_size=527591, scan_points=56070
+[建图] frame=1121, keyframes=50, loops=0, map_size=680088, scan_points=49535
+[回环] keyframe 1 -> 51, rmse=0.168 m, inlier=0.89, descriptor=0.327
+[回环] keyframe 1 -> 52, rmse=0.169 m, inlier=0.84, descriptor=0.332
+[回环] keyframe 1 -> 53, rmse=0.171 m, inlier=0.84, descriptor=0.324
+[回环] keyframe 1 -> 54, rmse=0.165 m, inlier=0.90, descriptor=0.289
+[回环] keyframe 4 -> 55, rmse=0.166 m, inlier=0.63, descriptor=0.296
+[回环] keyframe 1 -> 56, rmse=0.171 m, inlier=0.88, descriptor=0.303
+[回环] keyframe 1 -> 57, rmse=0.178 m, inlier=0.88, descriptor=0.309
+[回环] keyframe 1 -> 58, rmse=0.161 m, inlier=0.86, descriptor=0.299
+[建图] frame=1446, keyframes=60, loops=8, map_size=744277, scan_points=56313
+[回环] keyframe 0 -> 64, rmse=0.169 m, inlier=0.89, descriptor=0.024
+[回环] keyframe 2 -> 65, rmse=0.176 m, inlier=0.94, descriptor=0.039
+[保存] 3D 地图：/root/hello-robot/outputs/chapter8/g2_dual_lidar_3d_map.ply，800000 点
+[保存] 漂移/优化轨迹：/root/hello-robot/outputs/chapter8/g2_dual_lidar_3d_map_trajectory.csv
+[完成] keyframes=66, loop_closures=10

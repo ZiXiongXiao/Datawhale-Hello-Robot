@@ -1,5 +1,6 @@
 """在 GPUFree 课程根目录运行。复用第 8 章前后端，巡航结束后只重建一次地图。"""
 import csv
+import os
 from pathlib import Path
 import sys
 
@@ -10,7 +11,7 @@ from code_chapter8.lidar import DualRtxLidar
 from code_chapter8.simulation import G2MappingSimulation, SquarePatrol
 from code_chapter8.slam import DriftedOdometry, MappingBackend
 
-OUTPUT = Path("outputs/task2/offline")
+OUTPUT = Path(os.environ.get("TASK2_MAP_DIR", "outputs/task2/offline"))
 
 
 def main():

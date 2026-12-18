@@ -1,4 +1,5 @@
 """用第 8 章的关键帧轨迹、参考位置和 PLY 文件生成笔记中的两张图。"""
+import os
 from pathlib import Path
 
 import matplotlib
@@ -8,7 +9,7 @@ from matplotlib import font_manager
 import numpy as np
 
 OUT = Path(__file__).resolve().parent / "images"
-DATA = Path("outputs/task2/offline")
+DATA = Path(os.environ.get("TASK2_MAP_DIR", "outputs/task2/offline"))
 FONT = Path("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc")
 if FONT.exists():
     plt.rcParams["font.family"] = font_manager.FontProperties(fname=FONT).get_name()

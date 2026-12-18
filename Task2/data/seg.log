@@ -1,0 +1,36 @@
+[G2VisionSimulation] Isaac Sim 应用已启动
+[G2VisionSimulation] 场景：/root/hello-robot/assets/isaac/5.0/Isaac/Environments/Simple_Warehouse/full_warehouse.usd
+[G2VisionSimulation] G2：46 个自由度
+[G2RGBCamera] 已初始化 head_front：/genie/head_link3/head_front_Camera, resolution=(640, 400)
+[YOLOVision] 正在加载模型：/root/hello-robot/yolo26s-seg.pt
+[Segmentation] frame=0006, classes=[]
+[Segmentation] frame=0012, classes=[]
+[Segmentation] frame=0018, classes=[]
+[Segmentation] frame=0024, classes=[]
+[Segmentation] frame=0030, classes=[]
+[Segmentation] frame=0036, classes=[]
+[Segmentation] frame=0042, classes=[]
+[Segmentation] frame=0048, classes=[]
+[Segmentation] frame=0054, classes=[]
+[Segmentation] frame=0060, classes=[]
+[Segmentation] frame=0066, classes=[]
+[Segmentation] frame=0072, classes=[]
+[Segmentation] frame=0078, classes=[]
+[Segmentation] frame=0084, classes=[]
+[Segmentation] frame=0090, classes=[]
+[Segmentation] frame=0096, classes=[]
+[Segmentation] frame=0102, classes=[]
+[Segmentation] frame=0108, classes=[]
+[Segmentation] frame=0114, classes=[]
+[Segmentation] frame=0120, classes=[]
+[Segmentation] frame=0126, classes=[]
+[Segmentation] frame=0132, classes=[]
+[Segmentation] frame=0138, classes=[]
+[Segmentation] frame=0144, classes=[]
+[Segmentation] frame=0150, classes=[]
+[Segmentation] frame=0156, classes=[]
+[Segmentation] frame=0162, classes=[]
+[Segmentation] frame=0168, classes=[]
+[Segmentation] frame=0174, classes=[]
+[Segmentation] frame=0180, classes=[]
+[OpenCV] 已保存：/root/hello-robot/outputs/chapter7/semantic_segmentation.jpg

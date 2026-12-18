@@ -16,6 +16,6 @@ Datawhale 第 87 期组队学习 · 从零入门机器人开发与具身智能
 
 [![G2 前置相机画面，YOLO-World 框出五个纸箱](Task2/images/world.jpg)](Task2/README.md)
 
-[查看检测对照、二维栅格、三维点云和复现命令](Task2/README.md)
+[学习笔记与实验截图](Task2/README.md) · [详细实验报告与复现步骤](Task2/REPORT.md)
 
 课程来源为 [Datawhale Hello-Robot](https://github.com/datawhalechina/hello-robot)。

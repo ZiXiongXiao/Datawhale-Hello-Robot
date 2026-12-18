@@ -1,3 +1,5 @@
+[LiDAR mount OK] chapter8_lidar_left: /genie/base_link/chapter8_lidar_left/sensor
+[LiDAR mount OK] chapter8_lidar_right: /genie/base_link/chapter8_lidar_right/sensor
 [LiDAR] chapter8_lidar_left: first valid scan, 104784 points at render frame 2
 [LiDAR] chapter8_lidar_right: first valid scan, 104175 points at render frame 2
 [scan] frame=1 index=0 points=47837
