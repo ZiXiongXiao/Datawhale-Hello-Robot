@@ -18,4 +18,12 @@ Datawhale 第 87 期组队学习 · 从零入门机器人开发与具身智能
 
 [学习笔记与实验截图](Task2/README.md) · [详细实验报告与复现步骤](Task2/REPORT.md)
 
+## [Task 3 · G2 自主导航与机械臂规划](Task3/README.md)
+
+关掉移动障碍后，底盘为什么还会绕行？把两次导航轨迹放在一起看，再从桌边看看右臂怎样绕开黄色挡块去拿红块。
+
+[![G2 右臂在 RViz 中的原始路径和优化路径](Task3/images/arm.png)](Task3/README.md)
+
+[学习笔记与 RViz 截图](Task3/README.md) · [详细实验报告与复现步骤](Task3/REPORT.md)
+
 课程来源为 [Datawhale Hello-Robot](https://github.com/datawhalechina/hello-robot)。
