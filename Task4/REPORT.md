@@ -107,14 +107,14 @@ ckpt=/root/gpufree-data/hello-robot/chapter14/checkpoints/pi05_g2_color_blocks/c
 openpi/.venv/bin/python -u serve_model.py --model finetuned --checkpoint "$ckpt" --port 8014
 ```
 
-我这里直接读取共享盘时遇到 I/O 错误。把 `checkpoints` 下这套权重按原相对路径复制到本机，依照镜像的 `test_logs/model_manifest.json` 核对 17 个文件的大小和清单里提供的校验值后，再启动服务。因此[实际服务日志](data/policy-server.log)显示的是本机缓存路径。若在这台机器使用已经校验的副本，可在模型终端执行下面的命令替代上一段的最后一行。只对当前进程设置缓存根目录。
+我这里直接读取共享盘时遇到 I/O 错误。把 `checkpoints` 下这套权重按原相对路径复制到本机，依照镜像的 `test_logs/model_manifest.json` 核对 17 个文件的大小和清单里提供的校验值后，再启动服务。[服务日志](data/policy-server.log)保留了实验当时的路径。下方命令使用整理后的缓存目录。若在这台机器使用已经校验的副本，可在模型终端执行下面的命令替代上一段的最后一行。只对当前进程设置缓存根目录。
 
 ```bash
 openpi/.venv/bin/python -u - <<'PY'
 import logging, sys
 from pathlib import Path
 import config, serve_model
-config.CHECKPOINT_ROOT = Path("/root/1229/runs/cache14")
+config.CHECKPOINT_ROOT = Path("/root/hello-robot/outputs/Hello-Robot-2026-12-29/runs/cache14")
 path = config.CHECKPOINT_ROOT / "pi05_g2_color_blocks/color_blocks_lora_v1/9999"
 sys.argv = ["serve_model.py", "--model", "finetuned", "--checkpoint", str(path), "--port", "8014"]
 logging.basicConfig(level=logging.INFO, force=True)

@@ -1,5 +1,5 @@
 set -eu
-cd /root/1229/runs
+cd /root/hello-robot/outputs/Hello-Robot-2026-12-29/runs
 server=
 stop_server() {
     if [ -n "$server" ]; then

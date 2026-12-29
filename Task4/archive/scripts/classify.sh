@@ -1,6 +1,6 @@
 set -eu
 cd /root/hello-robot
-run=/root/1229/runs
+run=/root/hello-robot/outputs/Hello-Robot-2026-12-29/runs
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 PYTHONNOUSERSITE=1
 unset PYTHONHOME LD_LIBRARY_PATH LD_PRELOAD PYTHONPATH
 while ! grep -q '^Verified$' "$run/cache_qwen.log"; do
@@ -19,6 +19,6 @@ module.__file__=str(p)
 exec(compile(s.replace('/root/gpufree-data/hello-robot/chapter13','/dev/shm/task4-qwen13'),str(p),'exec'),module.__dict__)
 sys.modules['local_vlm']=module
 script='Datawhale-Hello-Robot/Task4/prompts.py'
-sys.argv=[script,'--model','/dev/shm/task4-qwen13','--output','/root/1229/runs/vlm/prompts.json']
+sys.argv=[script,'--model','/dev/shm/task4-qwen13','--output','/root/hello-robot/outputs/Hello-Robot-2026-12-29/runs/vlm/prompts.json']
 runpy.run_path(script,run_name='__main__')
 PY

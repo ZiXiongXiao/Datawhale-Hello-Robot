@@ -27,6 +27,6 @@ python3 Task4/make_gif.py "$dest/red" "$dest/pi05-red.gif"
 - [第 13 章](vlm/)保存了相机图、观察板、检测摘要和两轮指令测试的原始回复。
 - [预览图](previews/)包含头部视角动图、示教截图和按帧对照图。[全部实验日志](logs/)也保留了首轮加载失败和排错信息。成功启动策略服务对应 [server2.log](logs/server2.log)。
 - [模型清单](weights.json)记录权重仓库、版本、文件大小及原始清单提供的 SHA-256。模型文件需从相应来源取得。
-- [运行脚本](scripts/)是当时的工作副本，使用实验机的绝对路径和临时目录。采集或提取数据会写文件，复跑请按[实验报告](../REPORT.md)选用新目录。[robot87](robot87/)是早期按 manipulation 权重准备的工具，本次实测使用彩色方块微调权重。
+- [运行脚本](scripts/)中的缓存和输出路径已更新到实验机的 `/root/hello-robot/outputs/Hello-Robot-2026-12-29/runs`，日志保留实验时的路径。复跑时请按[实验报告](../REPORT.md)新建输出目录，避免覆盖已有数据。[robot87](robot87/)是早期按 manipulation 权重准备的工具，本次实测使用彩色方块微调权重。
 
 [学习笔记](../README.md) · [文字摘要](Task4.txt)

@@ -142,6 +142,7 @@ h1{font-size:clamp(24px,4vw,36px)}h2{font-size:1.45em}td{vertical-align:middle}
 <p>蓝色目标在这次扫描中的世界坐标约为 <code>(0.366, −3.556)</code> 米。选出蓝色后，程序才可以去查这个位置，计算留出停车距离的导航目标。本次在语义选择这一步停下，没有发送 Nav2 导航任务。</p>
 <p>把两章的输出放在一起看，我才分清楚该去哪里查问题。第 13 章里，我会先查候选目标和模型返回的颜色。第 14 章里，即使红色说得很清楚，还要看关节动作执行后红块有没有跟着走。这两次实验分别在导航场景和桌面场景完成。</p>
 <p><a href="#report">环境、命令与成功判定</a> · <a href="https://github.com/ZiXiongXiao/Datawhale-Hello-Robot/blob/main/Task5/README.md">Task 5 失败回合复盘</a> · <a href="https://github.com/datawhalechina/hello-robot">课程仓库</a></p>
+<p><a href="https://github.com/ZiXiongXiao/Datawhale-Hello-Robot/blob/main/Task4/archive/README.md">下载三组相机原帧、示教和数据集</a></p>
 <h1 id="report">从一句指令到红块入盒</h1>
 <p>2026 年 12 月 29 日 · 第 13、14 章实验记录 · <a href="#note">返回笔记与 GIF</a></p>
 <h2>1. 不启动仿真，先核对结果</h2>
@@ -258,12 +259,12 @@ export OPENPI_DATA_HOME=/root/gpufree-data/hello-robot/shared/openpi
 ckpt=/root/gpufree-data/hello-robot/chapter14/checkpoints/pi05_g2_color_blocks/color_blocks_lora_v1/9999
 openpi/.venv/bin/python -u serve_model.py --model finetuned --checkpoint "$ckpt" --port 8014
 </code></pre>
-<p>我这里直接读取共享盘时遇到 I/O 错误。把 <code>checkpoints</code> 下这套权重按原相对路径复制到本机，依照镜像的 <code>test_logs/model_manifest.json</code> 核对 17 个文件的大小和清单里提供的校验值后，再启动服务。因此<a download="policy-server.log" href="data:application/octet-stream;base64,SU5GTzphYnNsOkZpbmlzaGVkIHJlc3RvcmluZyBjaGVja3BvaW50IGluIDguNjcgc2Vjb25kcyBmcm9tIC9yb290LzEyMjkvcnVucy9jYWNoZTE0L3BpMDVfZzJfY29sb3JfYmxvY2tzL2NvbG9yX2Jsb2Nrc19sb3JhX3YxLzk5OTkvcGFyYW1zLgpJTkZPOnJvb3Q65qih5Z6L77yaL3Jvb3QvMTIyOS9ydW5zL2NhY2hlMTQvcGkwNV9nMl9jb2xvcl9ibG9ja3MvY29sb3JfYmxvY2tzX2xvcmFfdjEvOTk5OQpJTkZPOnJvb3Q65b2S5LiA5YyW57uf6K6h77yaL3Jvb3QvMTIyOS9ydW5zL2NhY2hlMTQvcGkwNV9nMl9jb2xvcl9ibG9ja3MvY29sb3JfYmxvY2tzX2xvcmFfdjEvOTk5OS9hc3NldHMvY2hhcHRlcjE0L2cyX2NvbG9yX2Jsb2NrcwpJTkZPOnJvb3Q6TG9SQee7k+aehO+8muaYrwpJTkZPOnJvb3Q6RzIgz4AwLjXmnI3liqHnm5HlkKznq6/lj6PvvJo4MDE0CklORk86d2Vic29ja2V0cy5zZXJ2ZXI6c2VydmVyIGxpc3RlbmluZyBvbiAxMjcuMC4wLjE6ODAxNAo=">实际服务日志</a>显示的是本机缓存路径。若在这台机器使用已经校验的副本，可在模型终端执行下面的命令替代上一段的最后一行。只对当前进程设置缓存根目录。</p>
+<p>我这里直接读取共享盘时遇到 I/O 错误。把 <code>checkpoints</code> 下这套权重按原相对路径复制到本机，依照镜像的 <code>test_logs/model_manifest.json</code> 核对 17 个文件的大小和清单里提供的校验值后，再启动服务。<a download="policy-server.log" href="data:application/octet-stream;base64,SU5GTzphYnNsOkZpbmlzaGVkIHJlc3RvcmluZyBjaGVja3BvaW50IGluIDguNjcgc2Vjb25kcyBmcm9tIC9yb290LzEyMjkvcnVucy9jYWNoZTE0L3BpMDVfZzJfY29sb3JfYmxvY2tzL2NvbG9yX2Jsb2Nrc19sb3JhX3YxLzk5OTkvcGFyYW1zLgpJTkZPOnJvb3Q65qih5Z6L77yaL3Jvb3QvMTIyOS9ydW5zL2NhY2hlMTQvcGkwNV9nMl9jb2xvcl9ibG9ja3MvY29sb3JfYmxvY2tzX2xvcmFfdjEvOTk5OQpJTkZPOnJvb3Q65b2S5LiA5YyW57uf6K6h77yaL3Jvb3QvMTIyOS9ydW5zL2NhY2hlMTQvcGkwNV9nMl9jb2xvcl9ibG9ja3MvY29sb3JfYmxvY2tzX2xvcmFfdjEvOTk5OS9hc3NldHMvY2hhcHRlcjE0L2cyX2NvbG9yX2Jsb2NrcwpJTkZPOnJvb3Q6TG9SQee7k+aehO+8muaYrwpJTkZPOnJvb3Q6RzIgz4AwLjXmnI3liqHnm5HlkKznq6/lj6PvvJo4MDE0CklORk86d2Vic29ja2V0cy5zZXJ2ZXI6c2VydmVyIGxpc3RlbmluZyBvbiAxMjcuMC4wLjE6ODAxNAo=">服务日志</a>保留了实验当时的路径。下方命令使用整理后的缓存目录。若在这台机器使用已经校验的副本，可在模型终端执行下面的命令替代上一段的最后一行。只对当前进程设置缓存根目录。</p>
 <pre><code class="language-bash">openpi/.venv/bin/python -u - &lt;&lt;'PY'
 import logging, sys
 from pathlib import Path
 import config, serve_model
-config.CHECKPOINT_ROOT = Path("/root/1229/runs/cache14")
+config.CHECKPOINT_ROOT = Path("/root/hello-robot/outputs/Hello-Robot-2026-12-29/runs/cache14")
 path = config.CHECKPOINT_ROOT / "pi05_g2_color_blocks/color_blocks_lora_v1/9999"
 sys.argv = ["serve_model.py", "--model", "finetuned", "--checkpoint", str(path), "--port", "8014"]
 logging.basicConfig(level=logging.INFO, force=True)

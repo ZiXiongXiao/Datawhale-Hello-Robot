@@ -2,7 +2,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 import time,hashlib
 src=Path('/root/gpufree-data/hello-robot/chapter13/Qwen3-VL-4B-Instruct')
-out=Path('/root/1229/runs/cache13')
+out=Path('/root/hello-robot/outputs/Hello-Robot-2026-12-29/runs/cache13')
 def copy(f):
  p=out/f.relative_to(src)
  p.parent.mkdir(exist_ok=True,parents=True)
