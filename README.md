@@ -40,4 +40,18 @@ Datawhale 第 87 期组队学习 · 从零入门机器人开发与具身智能
 
 [第 15、16 章学习总结](Task5/README.md) · [停滞检测、优势与光流复算](Task5/check.txt)
 
+## 实验存档与离线阅读
+
+下载对应的 HTML 后，用浏览器打开即可阅读图文和动图。原始数据按实验单独存放，可以只取需要的一组。
+
+| 任务 | 离线版 | 实验资料 |
+| --- | --- | --- |
+| Task 1 | [G2 控制](offline/Task1.html) | [控制实验截图](Task1/images/) |
+| Task 2 | [视觉与建图](offline/Task2.html) | [三次巡航的点云、地图和轨迹](Task2/archive/README.md) |
+| Task 3 | [底盘与机械臂规划](offline/Task3.html) | [五组 RViz 原图和录制脚本](Task3/archive/README.md) |
+| Task 4 | [模型抓放与实验报告](offline/Task4.html) | [三次执行原帧、原始示教和 LeRobot 数据集](Task4/archive/README.md) |
+| Task 5 | [经验纠错与未来预测](offline/Task5.html) | [文字总结和独立检查工具](Task5/archive/README.md) |
+
+这些资料可以直接用普通 Git 下载，无需 Git LFS。完整下载后，在仓库根目录运行 `sha256sum -c SHA256SUMS` 即可核对各任务的 `archive` 文件及离线版。实验日志中的设备标识和内存地址已做脱敏。仿真环境、课程资产和模型权重需另行准备，模型信息见 [Task 4 权重清单](Task4/archive/weights.json)。
+
 课程来源为 [Datawhale Hello-Robot](https://github.com/datawhalechina/hello-robot)。
