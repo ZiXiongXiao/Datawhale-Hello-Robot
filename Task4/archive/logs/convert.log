@@ -1,0 +1,17 @@
+[跳过] episode_0000.npz未成功
+WARNING:root:'torchcodec' is not available in your platform, falling back to 'pyav' as a default decoder
+
+Map:   0%|          | 0/101 [00:00<?, ? examples/s]
+Map:  77%|███████▋  | 78/101 [00:00<00:00, 761.63 examples/s]
+Map: 100%|██████████| 101/101 [00:00<00:00, 570.59 examples/s]
+
+Creating parquet from Arrow format:   0%|          | 0/2 [00:00<?, ?ba/s]
+Creating parquet from Arrow format: 100%|██████████| 2/2 [00:00<00:00, 47.81ba/s]
+
+Map:   0%|          | 0/101 [00:00<?, ? examples/s]
+Map:  85%|████████▌ | 86/101 [00:00<00:00, 843.65 examples/s]
+Map: 100%|██████████| 101/101 [00:00<00:00, 703.38 examples/s]
+
+Creating parquet from Arrow format:   0%|          | 0/2 [00:00<?, ?ba/s]
+Creating parquet from Arrow format: 100%|██████████| 2/2 [00:00<00:00, 43.16ba/s]
+[完成] LeRobot数据集：/root/1229/runs/lerobot/chapter14/g2_color_blocks，共2回合

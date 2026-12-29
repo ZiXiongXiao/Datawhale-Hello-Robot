@@ -54,3 +54,5 @@ source env.sh
 ```
 
 [Task 1 底盘控制](../Task1/README.md) · [Task 4 模型抓放](../Task4/README.md) · [Hello-Robot 课程](https://github.com/datawhalechina/hello-robot)
+
+[查看纯文字总结和检查工具](archive/README.md)

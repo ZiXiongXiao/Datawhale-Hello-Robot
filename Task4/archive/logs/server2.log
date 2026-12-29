@@ -1,0 +1,29 @@
+INFO:datasets:PyTorch version 2.7.1+cpu available.
+INFO:datasets:Polars version 1.30.0 available.
+INFO:datasets:JAX version 0.5.3 available.
+INFO:root:Loading model...
+INFO:2026-12-29 22:27:57,746:jax._src.xla_bridge:925: Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:jax._src.xla_bridge:Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:2026-12-29 22:27:57,747:jax._src.xla_bridge:925: Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+INFO:jax._src.xla_bridge:Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+INFO:absl:orbax-checkpoint version: 0.11.13
+INFO:absl:Created BasePyTreeCheckpointHandler: use_ocdbt=True, use_zarr3=False, pytree_metadata_options=PyTreeMetadataOptions(support_rich_types=False), array_metadata_store=<orbax.checkpoint._src.metadata.array_metadata_store.Store object at [address]>
+INFO:absl:Restoring checkpoint from /root/1229/runs/cache14/pi05_g2_color_blocks/color_blocks_lora_v1/9999/params.
+INFO:absl:[thread=MainThread] Failed to get flag value for EXPERIMENTAL_ORBAX_USE_DISTRIBUTED_PROCESS_ID.
+INFO:absl:[process=0] /jax/checkpoint/read/bytes_per_sec: 749.0 MiB/s (total bytes: 6.3 GiB) (time elapsed: 8 seconds) (per-host)
+INFO:absl:Finished restoring checkpoint in 8.67 seconds from /root/1229/runs/cache14/pi05_g2_color_blocks/color_blocks_lora_v1/9999/params.
+INFO:root:Norm stats not found in /root/hello-robot/code/code_chapter14/assets/chapter14_finetuned_runtime, skipping.
+INFO:root:模型：/root/1229/runs/cache14/pi05_g2_color_blocks/color_blocks_lora_v1/9999
+INFO:root:归一化统计：/root/1229/runs/cache14/pi05_g2_color_blocks/color_blocks_lora_v1/9999/assets/chapter14/g2_color_blocks
+INFO:root:LoRA结构：是
+INFO:root:G2 π0.5服务监听端口：8014
+INFO:websockets.server:server listening on 127.0.0.1:8014
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 46796) opened
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 46796) closed
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 33266) opened
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 33266) closed
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 54680) opened
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 54680) closed

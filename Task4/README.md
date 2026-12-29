@@ -65,3 +65,5 @@ Datawhale 第 87 期 Hello-Robot · Task 4 · 第 13、14 章
 把两章的输出放在一起看，我才分清楚该去哪里查问题。第 13 章里，我会先查候选目标和模型返回的颜色。第 14 章里，即使红色说得很清楚，还要看关节动作执行后红块有没有跟着走。这两次实验分别在导航场景和桌面场景完成。
 
 [环境、命令与成功判定](REPORT.md) · [Task 5 失败回合复盘](../Task5/README.md) · [课程仓库](https://github.com/datawhalechina/hello-robot)
+
+[下载三组相机原帧、示教和数据集](archive/README.md)

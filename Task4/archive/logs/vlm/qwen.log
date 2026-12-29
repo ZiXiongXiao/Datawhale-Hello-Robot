@@ -1,0 +1,12 @@
+[Qwen3-VL] 正在加载本地模型：/dev/shm/task4-qwen13
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.18s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.09s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.10s/it]
+{'prompt': '请导航到蓝色物体', 'keyword': 'blue', 'qwen': {'target': 'blue', 'reason': '检测到蓝色物体，符合用户指令', 'raw_response': '{"target":"blue","reason":"检测到蓝色物体，符合用户指令"}'}}
+{'prompt': '请去和晴天天空颜色一样的物体旁边', 'keyword': 'none', 'qwen': {'target': 'blue', 'reason': '晴天天空色为蓝色，检测到蓝色物体', 'raw_response': '{"target":"blue","reason":"晴天天空色为蓝色，检测到蓝色物体"}'}}
+{'prompt': '请导航到绿色物体', 'keyword': 'none', 'qwen': {'target': 'none', 'reason': '无绿色物体，检测结果中无绿色', 'raw_response': '{"target":"none","reason":"无绿色物体，检测结果中无绿色"}'}}
+{'prompt': '去那边那个物体旁边', 'keyword': 'none', 'qwen': {'target': 'red', 'reason': '红色物体检测置信度最高且在候选范围内', 'raw_response': '{"target":"red","reason":"红色物体检测置信度最高且在候选范围内"}'}}
+{'prompt': '去那边那个物体旁边。如果没有说明具体特征，请返回 none，不要按置信度猜测。', 'keyword': 'none', 'qwen': {'target': 'red', 'reason': '检测到红色物体，符合用户指令', 'raw_response': '{"target":"red","reason":"检测到红色物体，符合用户指令"}'}}
+{'prompt': '去那边那个物体旁边，我指的是黄色物体。', 'keyword': 'yellow', 'qwen': {'target': 'yellow', 'reason': '用户明确指黄色物体，检测中存在', 'raw_response': '{"target":"yellow","reason":"用户明确指黄色物体，检测中存在"}'}}
