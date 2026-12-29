@@ -26,4 +26,18 @@ Datawhale 第 87 期组队学习 · 从零入门机器人开发与具身智能
 
 [学习笔记与 RViz 截图](Task3/README.md) · [详细实验报告与复现步骤](Task3/REPORT.md)
 
+## [Task 4 · G2 选目标与 π0.5 抓放](Task4/README.md)
+
+夹爪到了盒子上方，红块却还在桌上。用固定机位和右腕相机回看 G2 第二次伸手，再对照每次执行 10 步和 50 步的轨迹。
+
+[![π0.5 控制 G2 抬起红色方块](Task4/images/view-46.png)](Task4/README.md)
+
+[学习笔记与双视角 GIF](Task4/README.md) · [实验报告与复现步骤](Task4/REPORT.md)
+
+## [Task 5 · 手臂一直在动，红块怎么还在桌上？](Task5/README.md)
+
+从一段失败的示教出发，看看什么时候该让专家接管，为什么同一段动作换到腕部相机里看，方块像是自己动了起来。
+
+[第 15、16 章学习总结](Task5/README.md) · [停滞检测、优势与光流复算](Task5/check.txt)
+
 课程来源为 [Datawhale Hello-Robot](https://github.com/datawhalechina/hello-robot)。

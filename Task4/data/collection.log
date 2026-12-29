@@ -1,0 +1,10 @@
+[采集] episode=0, target=red
+[采集] 保存episode_0000.npz, success=False
+[采集] episode=1, target=green
+[Task] green block 已通过物理抓取放入盒子（1/3）
+[采集] 保存episode_0001.npz, success=True
+[采集] episode=2, target=blue
+[Task] blue block 已通过物理抓取放入盒子（1/3）
+[采集] 保存episode_0002.npz, success=True
+[跳过] episode_0000.npz未成功
+[完成] LeRobot数据集：/root/1229/runs/lerobot/chapter14/g2_color_blocks，共2回合

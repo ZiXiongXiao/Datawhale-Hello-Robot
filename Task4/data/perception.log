@@ -1,0 +1,12 @@
+[传感器] G2 头部 RGB-D 相机与双 OS1 LiDAR 已启动
+[YOLO-World] 加载模型：/root/gpufree-data/hello-robot/chapter13/yolov8l-world.pt
+[YOLO-World] 开放词汇类别：['box']
+[相机] image=(400, 640, 3), depth=(400, 640), valid_depth=256000
+[感知] yellow conf=0.11 world=(-0.27, -1.86)
+[感知] red    conf=0.16 world=(-2.98, 0.28)
+[感知] red    conf=0.19 world=(-2.97, 0.28)
+[感知] red    conf=0.26 world=(-3.12, 0.28)
+[感知] blue   conf=0.27 world=(0.37, -3.56)
+[感知] 红、蓝、黄三个目标均已找到
+[决策] target=blue, reason=调试模式：颜色关键词匹配
+[完成] 感知与 VLM 决策完成，观察板：/root/1229/runs/vlm/target_observation_board.jpg
