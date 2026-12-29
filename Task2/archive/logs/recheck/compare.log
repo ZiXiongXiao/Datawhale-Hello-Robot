@@ -1,0 +1,2 @@
+yolo26s 1 [{'label': 'suitcase', 'score': 0.56221, 'xyxy': [229, 165, 348, 295]}]
+world 5 [{'label': 'cardboard box', 'score': 0.60159, 'xyxy': [228, 167, 350, 295]}, {'label': 'cardboard box', 'score': 0.56533, 'xyxy': [0, 166, 120, 284]}, {'label': 'cardboard box', 'score': 0.55418, 'xyxy': [85, 167, 237, 289]}, {'label': 'cardboard box', 'score': 0.35475, 'xyxy': [254, 49, 348, 142]}, {'label': 'cardboard box', 'score': 0.27615, 'xyxy': [262, 0, 354, 51]}]

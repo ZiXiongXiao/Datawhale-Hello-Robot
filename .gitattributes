@@ -1,0 +1,9 @@
+# Keep experimental exports byte-identical across operating systems.
+Task*/archive/** -text
+Task*/archive/**/*.ply binary
+Task*/archive/**/*.npz binary
+Task*/archive/**/*.parquet binary
+Task*/archive/**/*.xz binary
+Task*/archive/**/*.zip binary
+offline/*.html binary
+Task*/archive/**/*.csv whitespace=cr-at-eol

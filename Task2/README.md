@@ -107,6 +107,6 @@ python3 "$notes/plot.py"
 
 [相机采集](capture.py) · [同帧检测](compare.py) · [离线建图](map_offline.py) · [轨迹与点云绘图](plot.py)
 
-同帧对照需要镜像中的第 9 章 YOLO-World 和 CLIP 权重。绘图使用 NumPy 和 Matplotlib。原始 PLY 保存在 `outputs/task2/offline/warehouse.ply`，仓库中附上渲染预览。重新采集时传感器出帧时刻可能变化，关键帧数量和分数会有差异。
+同帧对照需要镜像中的第 9 章 YOLO-World 和 CLIP 权重。绘图使用 NumPy 和 Matplotlib。原始 PLY 保存在 `outputs/task2/offline/warehouse.ply`，仓库中附上了[原始点云和复跑数据](archive/README.md)。重新采集时传感器出帧时刻可能变化，关键帧数量和分数会有差异。
 
 课程来源为 [Datawhale Hello-Robot](https://github.com/datawhalechina/hello-robot) 第 7、8 章。

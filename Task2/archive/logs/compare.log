@@ -1,0 +1,6 @@
+[ WARN:0@3.217] global loadsave.cpp:268 findDecoder imread_('/root/hello-robot/Datawhale-Hello-Robot/Task2/images/warehouse.png'): can't open/read file: check file path/integrity
+Traceback (most recent call last):
+  File "/root/hello-robot/Datawhale-Hello-Robot/Task2/compare.py", line 35, in <module>
+    raise FileNotFoundError("请先运行 capture.py 或使用笔记附带的图像")
+FileNotFoundError: 请先运行 capture.py 或使用笔记附带的图像
+There was an error running python
