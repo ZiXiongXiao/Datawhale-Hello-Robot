@@ -1,0 +1,9 @@
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/root/hello-robot/.tmp/runtime-root'
+[INFO] [1797771776.493975333] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1797771776.494095399] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[INFO] [1797771776.574434901] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1797771797.769628524] [rviz2]: Trying to create a map of size 190 x 190 using 1 swatches
+[ERROR] [1797771797.802127565] [rviz2]: Vertex Program:rviz/glsl120/indexed_8bit_image.vert Fragment Program:rviz/glsl120/indexed_8bit_image.frag GLSL link result :
+active samplers with a different type refer to the same texture image unit
+[INFO] [1797771907.519024596] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+The X11 connection broke (error 1). Did the X11 server die?

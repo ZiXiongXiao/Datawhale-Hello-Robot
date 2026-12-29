@@ -50,3 +50,5 @@ Datawhale 第 87 期 Hello-Robot · Task 3 · 第 10、11 章
 | 怎么执行 | 根据前方目标点调整前进、横移和转向速度 | 给路径加上时间，逐步发送关节角度并读取实际角度 |
 
 [详细实验报告、运行命令与数据复算](REPORT.md) · [底盘日志](data/navigation.log) · [机械臂日志](data/arm.log) · [课程仓库](https://github.com/datawhalechina/hello-robot)
+
+[下载五组 RViz 截图和日志](archive/README.md)

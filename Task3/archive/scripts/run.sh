@@ -1,0 +1,35 @@
+#!/bin/bash
+set -e
+cd /root/hello-robot
+n=$1
+out=$PWD/outputs/task3/$n
+mkdir -p "$out"
+export DISPLAY=:$((70+n)) ROS_DOMAIN_ID=0
+Xvfb "$DISPLAY" -screen 0 1600x1000x24 -nolisten tcp +extension GLX >"$out/x.log" 2>&1 &
+xpid=$!
+trap 'kill $xpid 2>/dev/null || true' EXIT
+sleep 1
+openbox >"$out/openbox.log" 2>&1 &
+LIBGL_ALWAYS_SOFTWARE=1 bash code/code_chapter${n}_1/run_rviz.sh >"$out/rviz.log" 2>&1 &
+rvpid=$!
+sleep 4
+xdotool search --onlyvisible --pid "$rvpid" getwindowname %@ || true
+xdotool key alt+F10 || true
+/usr/bin/python3 - "$out" <<'PY' &
+from PIL import ImageGrab
+import time,os,sys
+for i in range(480):
+    im=ImageGrab.grab(xdisplay=os.environ['DISPLAY'])
+    im.save(f'{sys.argv[1]}/{i:03}.png',compress_level=1)
+    time.sleep(.35)
+PY
+grab=$!
+if [[ $n == 10 ]]; then demo=demo_navigation; else demo=demo_pick_red; fi
+(
+source env.sh
+/root/isaacsim/python.sh "code/code_chapter${n}_1/$demo.py" --headless
+) >"$out/sim.log" 2>&1 || echo 'check sim.log'
+sleep 1
+kill "$grab" "$rvpid" 2>/dev/null || true
+tail -35 "$out/sim.log"
+tail -10 "$out/rviz.log"

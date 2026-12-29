@@ -1,0 +1,4 @@
+[INFO] [1797772092.599328747] [static_transform_publisher_68ieLeoKjQYkzlYB]: Spinning until stopped - publishing transform
+translation: ('0.000000', '0.000000', '0.000000')
+rotation: ('-0.707107', '0.000000', '0.000000', '0.707107')
+from 'world' to 'arm_base_link'

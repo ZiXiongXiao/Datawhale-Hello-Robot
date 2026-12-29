@@ -1,0 +1,6 @@
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/root/hello-robot/.tmp/runtime-root'
+[INFO] [1797771908.952770058] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1797771908.952892578] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[INFO] [1797771909.008392664] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1797772063.739304143] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+The X11 connection broke (error 1). Did the X11 server die?
